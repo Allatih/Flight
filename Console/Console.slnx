@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../ClassLibrary1/FlightClasses.csproj" />
+  <Project Path="Main.csproj" />
+</Solution>
